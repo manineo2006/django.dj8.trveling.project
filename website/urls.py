@@ -7,6 +7,7 @@ urlpatterns = [
     
     path('about/', about, name='about'),
     path('index/', index, name='index'),
+    path('elements', elements, name='elements'),
     path('contact/', contact, name='contact'),
     path('test/', test, name='test'),
     path('sana/', sana, name='sana'),
